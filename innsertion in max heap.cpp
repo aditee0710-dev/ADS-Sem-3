@@ -1,13 +1,11 @@
 #include <iostream>
 using namespace std;
-
 class MaxHeap
 {
     int arr[100];
     int size;
 
 public:
-
     MaxHeap()
     {
         size = 0;
