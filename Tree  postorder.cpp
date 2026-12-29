@@ -1,7 +1,5 @@
 #include<iostream>
 using namespace std;
-
-
 #include <iostream>
 using namespace std;
 
@@ -14,8 +12,6 @@ struct Node {
         left = right = nullptr;
     }
 };
-
-
 void postorder(Node* root) {
     if (root == nullptr)
         return;
