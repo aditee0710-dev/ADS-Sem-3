@@ -1,6 +1,5 @@
 #include <iostream>
 using namespace std;
-
 struct Node {
     int val;
     Node* left;
@@ -11,7 +10,6 @@ struct Node {
         right = NULL;
     }
 };
-
 Node* insert(Node* root, int val) {
     if (root == NULL) {
         return new Node(val);
@@ -23,7 +21,6 @@ Node* insert(Node* root, int val) {
     }
     return root;
 }
-
 Node* findMin(Node* root) {
     if (root == NULL) {
         return NULL;
