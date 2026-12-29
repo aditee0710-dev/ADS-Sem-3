@@ -1,9 +1,7 @@
 #include <iostream>
 using namespace std;
-
 int heap[100];
 int n = 0;
-
 void insert(int value)
 {
     n++;
